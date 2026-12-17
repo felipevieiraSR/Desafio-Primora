@@ -1,5 +1,6 @@
 # Painel Vetor — Consulta e Gerenciamento de Unidades e Clientes (Primora / BFD)
 
+> **Aplicação em produção:** [desafio-primora.vercel.app](https://desafio-primora.vercel.app)
 > Projeto Integrador desenvolvido no programa **Bolsa Futuro Digital (BFD)** em parceria com a empresa **Primora Soluções em TI**, voltado à consulta e acompanhamento executivo de **unidades regionais (tenants)** e **clientes B2B** da **Distribuidora Vetor**.
 
 ---
